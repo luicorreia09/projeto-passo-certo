@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passo Firme | Início</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"> <span>Passo Firme</span></a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="active" href="index.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="carrinho"> Carrinho: <strong id="quantidade">0</strong></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">Seu estilo começa pelos pés</span>
+        <h1>Encontre o calçado perfeito para você!</h1>
+        <p>Conforto, qualidade e estilo em um só lugar. Descubra modelos para acompanhar todos os seus passos.</p>
+        <a class="btn" href="produtos.html">Ver produtos </a>
+      </div>
+      <div class="hero-image">
+        <img src="./imgs/tv.jpg" alt="Tênis esportivo vermelho">
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2 class="section-title">Destaques da loja</h2>
+      <div class="produtos" id="destaques"></div>
+      <p class="center"><a class="btn btn-outline" href="produtos.html">Ver todos os produtos →</a></p>
+    </section>
+
+    <section class="sobre section" id="sobre">
+      <div class="container narrow">
+        <h2 class="section-title">Sobre nossa loja</h2>
+        <p>A Passo Firme é uma loja de calçados que busca oferecer conforto, qualidade e estilo para todos os clientes. Nosso objetivo é proporcionar uma ótima experiência de compra com produtos de qualidade e preços acessíveis.</p>
+      </div>
+    </section>
+
+    <section class="container section contato" id="contato">
+      <h2 class="section-title">Entre em contato</h2>
+      <p>Email: contato@passofirme.com</p>
+      <p>Telefone: (84) 99999-9999</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Passo Firme — Todos os direitos reservados.</div>
+  </footer>
+  <script src="script.js"></script>
+  <script>window.addEventListener("DOMContentLoaded", () => renderizarDestaques());</script>
+</body>
+</html>

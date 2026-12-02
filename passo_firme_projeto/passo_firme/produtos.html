@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Passo Firme | Produtos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"> <span>Passo Firme</span></a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a class="active" href="produtos.html">Produtos</a>
+        <a href="index.html#sobre">Sobre nós</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+      <div class="carrinho"> Carrinho: <strong id="quantidade">0</strong></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-heading">
+      <h1>Nossos produtos</h1>
+      <p>Encontre o modelo ideal para cada ocasião.</p>
+    </section>
+
+    <form class="filters" id="busca">
+      <input type="search" id="termo" placeholder="Buscar por nome do calçado..." aria-label="Buscar por nome">
+      <button class="btn" type="submit">Buscar</button>
+    </form>
+
+    <section class="produtos catalogo" id="lista-produtos"></section>
+    <p class="mensagem-vazia" id="mensagem-vazia" hidden>Nenhum produto encontrado.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Passo Firme — Todos os direitos reservados.</div>
+  </footer>
+  <script src="script.js"></script>
+  <script>window.addEventListener("DOMContentLoaded", () => { renderizarProdutos(); configurarBusca(); });</script>
+</body>
+</html>
